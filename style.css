@@ -1,0 +1,36 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  width: 100vw;
+  height: 100vh;
+  background: #0f7a3d; /* green table */
+  overflow: hidden;
+  touch-action: none; /* important for mobile */
+}
+
+/* RESPONSIVE SCALE WRAPPER */
+#game-wrapper {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform-origin: center center;
+}
+
+/* GAME ROOT (LOGICAL SIZE) */
+#game {
+  position: relative;
+
+  /* DESIGN RESOLUTION */
+  width: 360px;
+  height: 640px;
+  background: #0f7a3d; 
+  background: rgba(0, 0, 0, 0.05); 
+}
+
+
