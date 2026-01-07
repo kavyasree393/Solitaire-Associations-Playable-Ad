@@ -9,12 +9,12 @@
 body {
   width: 100vw;
   height: 100vh;
-  background: #0f7a3d; /* green table */
+  background: #0f7a3d;
   overflow: hidden;
-  touch-action: none; /* important for mobile */
+  touch-action: none;
 }
 
-/* RESPONSIVE SCALE WRAPPER */
+/* SCALE WRAPPER */
 #game-wrapper {
   position: absolute;
   left: 50%;
@@ -22,15 +22,34 @@ body {
   transform-origin: center center;
 }
 
-/* GAME ROOT (LOGICAL SIZE) */
+/* GAME ROOT */
 #game {
   position: relative;
-
-  /* DESIGN RESOLUTION */
   width: 360px;
   height: 640px;
-  background: #0f7a3d; 
-  background: rgba(0, 0, 0, 0.05); 
+  background: #0f7a3d;
 }
 
+/* CARD */
+.card {
+  position: absolute;
+  width: 66px;   /* reduced */
+  height: 86px; /* reduced */
+}
 
+/* CARD IMAGE */
+.card-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+/* ITEM IMAGE */
+.card-item {
+  position: absolute;
+  width: 60%;
+  height: auto;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
